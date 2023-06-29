@@ -6,7 +6,7 @@ Als eerst ben ik gaan kijken naar hoe onze web app gedesigned zou moeten worden.
 
 Mijn eerste concept houdt hier rekening mee. 
 
-![homepage](https://github.com/brentjeh/meesterproef-2223/assets/94917751/c5ca95d5-0279-47d4-b897-f1095b68cda2)
+![homepage](https://github.com/brentjeh/meesterproef-2223/blob/main/images-productbio/versie-1/homepage.jpg)
 Ik heb een homepage gemaakt waarin de core-functionaliteit centraal staat. De gebruiker kan zien hoeveel water er in zijn regenton zit, en kan de regenton legen zodra deze vol begint te raken.
 
 ![lege-regenton](https://github.com/brentjeh/meesterproef-2223/assets/94917751/a196473f-6c54-4db1-8fc8-5f9701a819bc)
