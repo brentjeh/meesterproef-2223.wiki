@@ -72,3 +72,6 @@ Ik heb een homepage gemaakt waarin de core-functionaliteit centraal staat. De ge
 Daarnaast is er een state dat de regenton geleegd moet worden. De app geeft de gebruiker dan een melding dat de regenton bijna vol is, en dat deze geleegd moet worden voordat het water verspilt wordt. Verder hebben we een state toegevoegd waar de regenton al leeg is. De app geeft de gebruiker dan een melding dat de regenton niet geleegd kan worden omdat de regenton al geleegd is. Vervolgens heb ik een pagina gemaakt waar de gebruiker kan kijken naar de gegevens van de regenpijpen die aangesloten zijn aan zijn regenton, de hoeveelheid regentonnen en hoeveel liter deze bevatten en hoe groot zijn dak is. Als laatst heb ik een menu toegevoegd waarin de gebruiker naar andere delen van de app kan navigeren.
 
 ![alles-geheel](https://github.com/brentjeh/meesterproef-2223/assets/94917751/173c47ef-6346-49ac-a5fe-a323c9803748)
+
+## Iteratie 1 Presenteren
+Tijdens de presentatie van week 1 hebben we te horen gekregen dat ze het erg knap vonden dat we al iets met code hadden gedaan. Ze wilden voor de regenton alleen echt een design hebben. Verder waren ze tevreden.
