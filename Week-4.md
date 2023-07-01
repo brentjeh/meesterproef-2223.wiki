@@ -1,1 +1,6 @@
-Filler
+## Design Versie 4
+Ik heb de huisstijl uiteindelijk toegepast op de schermen die we al hadden gemaakt. Dit is hoe alles er uiteindelijk uit heeft komen te zien.
+
+![geheel-v3](https://github.com/brentjeh/meesterproef-2223/assets/94917751/f028e7c8-2d69-444c-962b-5af75ade21b9)
+
+Ik heb wel een aantal dingen aangepast aan de vorige schermen. Bijvoorbeeld, ik heb het menu omgezet van een hamburger menu die open klapt naar een menu dat onderaan het scherm zat. Ik heb deze keuze gemaakt omdat er niet veel links in het menu hoeven te staan, waardoor de gebruiker gewoon via de homepagina naar de gegevens en statistieken pagina kan navigeren. Verder heb ik de statistieken pagina uitgebreid. Ik heb een staafdiagram gemaakt, maar als team hebben we uiteindelijk besloten deze niet mee te nemen in het ontwerp, aangezien het ons onrealistisch leek om dit met code te realiseren in de tijd die we nog over hadden. Verder heb ik een scherm vormgegeven waarin de gebruiker feedback krijgt op basis van hoe vol zijn regenton zit. Hoe meer water er in de regenton blijft zitten, hoe droger de grond wordt. Wanneer het in het echt regent is er ook een animatie 
