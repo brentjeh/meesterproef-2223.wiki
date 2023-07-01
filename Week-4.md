@@ -151,3 +151,9 @@ fieldset5TerugKnop.addEventListener('click', function(event) {
     fieldsetStap4.style.backgroundColor = "#36A734";
 });
 ```
+
+## Code review met Joost
+Omdat ik vooral nog bezig was met het design van de applicatie, gaf Joost dringend het advies om de code in te gaan duiken.
+
+## Design review met Sanne
+Vasilis leek erg tevreden met het design. Eigenlijk was er in voor dit deel in het proces niet heel veel feedback gegeven.
