@@ -225,4 +225,8 @@ fieldset .punt:has(input[type="radio"]:checked), .schuin:has(input[type="radio"]
 }
 ```
 
-## Standup met 
+## Code review met Joost
+Omdat ik vooral nog bezig was met het design van de applicatie, gaf Joost dringend het advies om de code in te gaan duiken.
+
+## Design review review met Vasilis
+Vasilis leek erg tevreden met het design. Eigenlijk was er in voor dit deel in het proces niet heel veel feedback gegeven.
