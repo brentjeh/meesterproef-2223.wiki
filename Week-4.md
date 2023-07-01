@@ -152,8 +152,8 @@ fieldset5TerugKnop.addEventListener('click', function(event) {
 });
 ```
 
-## Code review met Joost
-Omdat ik vooral nog bezig was met het design van de applicatie, gaf Joost dringend het advies om de code in te gaan duiken.
+## Code review met Robert
+Robert vond dat ik prima onderweg was. Ik wist eerst niet waarom de bovenstaande JavaScript code niet werkte, dus ik vroeg wat mogelijk het probleem was. Hierdoor kwam ik erachter dat er een probleem zat in Martijn en Daniels code.
 
 ## Design review met Sanne
 Omdat we zo goed als aan het einde van het maken van het ontwerp waren, konden we goed feedback krijgen op wat we hadden om te zien waar mogelijke verbeteringen in zaten. Als eerst gaf Sanne mij de feedback om het menu om te zetten naar een hub and spoke menu. Dit houdt in dat het menu onderaan verdwijnt zodra er bijvoorbeeld op de 'gegevens' icoon wordt getikt. In plaats van het menu verschijnt er dan een pijltje linksboven het scherm. Zodra de gebruiker op dit pijltje klikt wordt hij terug gebracht naar de homepagina. De logica achter dit is dat er meer schermruimte vrij komt en omdat het toch niet vaak voorkomt dan de gebruiker van bijvoorbeeld de gegevens pagina naar de statistieken pagina gaat.
