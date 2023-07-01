@@ -156,4 +156,7 @@ fieldset5TerugKnop.addEventListener('click', function(event) {
 Omdat ik vooral nog bezig was met het design van de applicatie, gaf Joost dringend het advies om de code in te gaan duiken.
 
 ## Design review met Sanne
-Vasilis leek erg tevreden met het design. Eigenlijk was er in voor dit deel in het proces niet heel veel feedback gegeven.
+Omdat we zo goed als aan het einde van het maken van het ontwerp waren, konden we goed feedback krijgen op wat we hadden om te zien waar mogelijke verbeteringen in zaten. Als eerst gaf Sanne mij de feedback om het menu om te zetten naar een hub and spoke menu. Dit houdt in dat het menu onderaan verdwijnt zodra er bijvoorbeeld op de 'gegevens' icoon wordt getikt. In plaats van het menu verschijnt er dan een pijltje linksboven het scherm. Zodra de gebruiker op dit pijltje klikt wordt hij terug gebracht naar de homepagina.
+
+![hub-and-spoke](https://github.com/brentjeh/meesterproef-2223/assets/94917751/98e67f26-ac38-4c11-9243-d2b2dab7eb80)
+
