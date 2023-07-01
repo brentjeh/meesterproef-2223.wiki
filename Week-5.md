@@ -108,4 +108,7 @@ function validateForm() {
   }
 ```
 
-Aan de hand van Roberts feedback ben ik de code gaan inkorten.
+Aan de hand van Roberts feedback heb ik de code ingekort.
+
+## Feedback van SPATwater op ons eindproduct en teamwerking
+Dit team heeft in korte tijd een goed werkend product afgeleverd en de verwachtingen (bovengemiddeld) waargemaakt. Feedback werd goed meegenomen en er is in het product veel aandacht geweest voor verlangd design. Er zitten in het product wel verbeterpunten om tot een eindproduct te komen, maar de core-functionaliteit werkt grotendeels. Alleen het aanpassen van gegevens werkt nog niet optimaal, wat wel core-functionaliteit werd geacht, zoals de grootte van de regenton. Desondanks heeft het team bovengemiddeld gepresteerd en een product afgeleverd waar we als opdrachtgever verder mee kunnen om te voldoen aan de vragen van onze klanten. Het design en animaties sloten aan bij onze wens. Heel erg bedankt team! We zijn erg tevreden.
